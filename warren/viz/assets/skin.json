@@ -1,0 +1,293 @@
+{
+ "tile": 16,
+ "map": {
+  "terrain:grass": [
+   0,
+   0,
+   16,
+   16
+  ],
+  "terrain:tall_grass": [
+   16,
+   0,
+   16,
+   16
+  ],
+  "terrain:path": [
+   32,
+   0,
+   16,
+   16
+  ],
+  "terrain:tree": [
+   48,
+   0,
+   16,
+   16
+  ],
+  "terrain:water": [
+   64,
+   0,
+   16,
+   16
+  ],
+  "terrain:gym_floor": [
+   80,
+   0,
+   16,
+   16
+  ],
+  "terrain:dirt": [
+   96,
+   0,
+   16,
+   16
+  ],
+  "terrain:rock": [
+   112,
+   0,
+   16,
+   16
+  ],
+  "terrain:concrete": [
+   0,
+   16,
+   16,
+   16
+  ],
+  "terrain:street": [
+   16,
+   16,
+   16,
+   16
+  ],
+  "terrain:kitchen_floor": [
+   32,
+   16,
+   16,
+   16
+  ],
+  "terrain:kitchen_wall": [
+   48,
+   16,
+   16,
+   16
+  ],
+  "terrain:river": [
+   64,
+   16,
+   16,
+   16
+  ],
+  "terrain:bridge": [
+   80,
+   16,
+   16,
+   16
+  ],
+  "terrain:building": [
+   96,
+   16,
+   16,
+   16
+  ],
+  "terrain:station": [
+   112,
+   16,
+   16,
+   16
+  ],
+  "terrain:park": [
+   0,
+   32,
+   16,
+   16
+  ],
+  "template:engineer": [
+   16,
+   32,
+   16,
+   16
+  ],
+  "template:medic": [
+   32,
+   32,
+   16,
+   16
+  ],
+  "template:coordinator": [
+   48,
+   32,
+   16,
+   16
+  ],
+  "template:worker": [
+   64,
+   32,
+   16,
+   16
+  ],
+  "template:citizen": [
+   80,
+   32,
+   16,
+   16
+  ],
+  "template:conductor": [
+   96,
+   32,
+   16,
+   16
+  ],
+  "template:cook": [
+   112,
+   32,
+   16,
+   16
+  ],
+  "id:cook-b": [
+   0,
+   48,
+   16,
+   16
+  ],
+  "id:ash": [
+   16,
+   48,
+   16,
+   16
+  ],
+  "template:trainer": [
+   32,
+   48,
+   16,
+   16
+  ],
+  "template:gym_leader": [
+   48,
+   48,
+   16,
+   16
+  ],
+  "id:blu": [
+   64,
+   48,
+   16,
+   16
+  ],
+  "template:civilian": [
+   80,
+   48,
+   16,
+   16
+  ],
+  "template:marshal": [
+   96,
+   48,
+   16,
+   16
+  ],
+  "kind:agent": [
+   112,
+   48,
+   16,
+   16
+  ],
+  "template:train": [
+   0,
+   64,
+   33,
+   16
+  ],
+  "template:bridge": [
+   33,
+   64,
+   16,
+   16
+  ],
+  "template:furnace": [
+   49,
+   64,
+   16,
+   16
+  ],
+  "template:assembler": [
+   65,
+   64,
+   16,
+   16
+  ],
+  "template:iron_node": [
+   81,
+   64,
+   16,
+   16
+  ],
+  "template:coal_node": [
+   97,
+   64,
+   16,
+   16
+  ],
+  "template:stone_node": [
+   0,
+   80,
+   16,
+   16
+  ],
+  "template:stove": [
+   16,
+   80,
+   16,
+   16
+  ],
+  "template:chop_station": [
+   32,
+   80,
+   16,
+   16
+  ],
+  "template:crate": [
+   48,
+   80,
+   16,
+   16
+  ],
+  "template:window": [
+   64,
+   80,
+   16,
+   16
+  ],
+  "template:toolbox": [
+   80,
+   80,
+   16,
+   16
+  ],
+  "template:toolkit": [
+   96,
+   80,
+   16,
+   16
+  ],
+  "template:cache": [
+   112,
+   80,
+   16,
+   16
+  ],
+  "template:ward": [
+   0,
+   96,
+   16,
+   16
+  ],
+  "template:rubble": [
+   16,
+   96,
+   16,
+   16
+  ]
+ }
+}

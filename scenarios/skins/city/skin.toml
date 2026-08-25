@@ -1,0 +1,113 @@
+# Shared city skin pack: train_evacuation + city_evacuation.
+# Rebuild sheets with:  python scenarios/skins/city/build.py
+
+[pack]
+tile = 16
+background = "#0e1118"
+
+[sheets.tiles]
+file = "sheets/tiles.png"
+
+[sheets.character_base]
+file = "sheets/character_base.png"
+
+[sheets.human_worker_red]
+file = "sheets/human_worker_red.png"
+
+[sheets.human_worker_cyan]
+file = "sheets/human_worker_cyan.png"
+
+[sheets.archer_green]
+file = "sheets/archer_green.png"
+
+[sheets.archer_purple]
+file = "sheets/archer_purple.png"
+
+[sheets.mage_red]
+file = "sheets/mage_red.png"
+
+[sheets.mage_cyan]
+file = "sheets/mage_cyan.png"
+
+[sheets.soldier_blue]
+file = "sheets/soldier_blue.png"
+
+[sheets.soldier_yellow]
+file = "sheets/soldier_yellow.png"
+
+# ---------------------------------------------------------------- terrain
+# variants are weighted by repetition; asphalt_b carries a lane marking
+[terrain.street]
+sheet = "tiles"
+variants = [[0, 0], [0, 0], [0, 0], [2, 0], [0, 0], [2, 0], [0, 0], [1, 0]]
+
+[terrain.station]
+sheet = "tiles"
+variants = [[3, 0]]
+
+[terrain.building]
+sheet = "tiles"
+variants = [[4, 0], [5, 0], [6, 0]]
+
+[terrain.park]
+sheet = "tiles"
+variants = [[7, 0], [7, 0], [7, 0], [8, 0]]
+
+[terrain.river]
+sheet = "tiles"
+variants = [[9, 0]]
+
+[terrain.bridge]
+sheet = "tiles"
+variants = [[10, 0]]
+
+# --------------------------------------------------------------- fixtures
+[entity."template:rubble"]
+sheet = "tiles"
+at = [11, 0]
+anchor = [0.5, 0.62]
+scale = 1.1
+
+[entity."template:train"]
+sheet = "tiles"
+px = [0, 16, 48, 32]
+anchor = [0.5, 0.72]
+scale = 0.7
+
+# ----------------------------------------------------------------- people
+# Puny Characters sheets: 32px frames, 8 direction rows in order
+# S, SE, E, NE, N, NW, W, SW; columns 0-3 hold the idle/walk cycle.
+# `sheets` lists alternates — each agent id hashes to one (crowd variety).
+[entity."template:civilian"]
+sheets = ["character_base", "human_worker_red", "human_worker_cyan",
+          "archer_green", "archer_purple", "mage_red", "mage_cyan"]
+frame = [32, 32]
+anchor = [0.5, 0.70]
+scale = 1.05
+anims.idle = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1], fps = 2.5 }
+anims.walk = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1, 2, 3], fps = 9 }
+
+[entity."template:citizen"]
+sheets = ["character_base", "human_worker_red", "human_worker_cyan",
+          "archer_green", "archer_purple", "mage_red", "mage_cyan"]
+frame = [32, 32]
+anchor = [0.5, 0.70]
+scale = 1.05
+anims.idle = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1], fps = 2.5 }
+anims.walk = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1, 2, 3], fps = 9 }
+
+[entity."template:marshal"]
+sheet = "soldier_yellow"
+frame = [32, 32]
+anchor = [0.5, 0.70]
+scale = 1.15
+anims.idle = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1], fps = 2.5 }
+anims.walk = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1, 2, 3], fps = 9 }
+
+[entity."template:conductor"]
+sheet = "soldier_blue"
+frame = [32, 32]
+anchor = [0.5, 0.70]
+scale = 1.15
+anims.idle = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1], fps = 2.5 }
+anims.walk = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1, 2, 3], fps = 9 }

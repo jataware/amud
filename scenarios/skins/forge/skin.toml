@@ -1,0 +1,206 @@
+# forge skin pack: six-zone industrial theater.
+# Rebuild sheets with:  python scenarios/skins/forge/build.py
+
+[pack]
+tile = 16
+background = "#10131a"
+
+[sheets.tiles]
+file = "sheets/tiles.png"
+
+[sheets.human_worker_red]
+file = "sheets/human_worker_red.png"
+
+[sheets.human_worker_cyan]
+file = "sheets/human_worker_cyan.png"
+
+[sheets.character_base]
+file = "sheets/character_base.png"
+
+[sheets.soldier_blue]
+file = "sheets/soldier_blue.png"
+
+[sheets.soldier_yellow]
+file = "sheets/soldier_yellow.png"
+
+[sheets.mage_red]
+file = "sheets/mage_red.png"
+
+[sheets.archer_purple]
+file = "sheets/archer_purple.png"
+
+[sheets.archer_green]
+file = "sheets/archer_green.png"
+
+[sheets.orc_grunt]
+file = "sheets/orc_grunt.png"
+
+[sheets.orc_peon_red]
+file = "sheets/orc_peon_red.png"
+
+# ---------------------------------------------------------------- terrain
+[terrain.dirt]
+sheet = "tiles"
+variants = [[0, 0], [0, 0], [1, 0]]
+
+[terrain.road]
+sheet = "tiles"
+variants = [[2, 0], [2, 0], [2, 0], [3, 0]]
+
+[terrain.rock]
+sheet = "tiles"
+variants = [[4, 0]]
+
+[terrain.trees]
+sheet = "tiles"
+variants = [[6, 0]]
+
+[terrain.water]
+sheet = "tiles"
+variants = [[7, 0]]
+
+[terrain.span]
+sheet = "tiles"
+variants = [[8, 0]]
+
+[terrain.block]
+sheet = "tiles"
+variants = [[9, 0], [10, 0], [11, 0]]
+
+# --------------------------------------------------------------- fixtures
+[entity."template:ore_vein"]
+sheet = "tiles"
+at = [12, 0]
+anchor = [0.5, 0.62]
+
+[entity."template:coal_seam"]
+sheet = "tiles"
+at = [13, 0]
+anchor = [0.5, 0.62]
+
+[entity."template:sulfur_pit"]
+sheet = "tiles"
+at = [14, 0]
+anchor = [0.5, 0.62]
+
+[entity."template:depot"]
+sheet = "tiles"
+at = [15, 0]
+anchor = [0.5, 0.62]
+scale = 1.1
+
+[entity."template:chem_plant"]
+sheet = "tiles"
+at = [16, 0]
+anchor = [0.5, 0.62]
+scale = 1.15
+
+[entity."template:parts_plant"]
+sheet = "tiles"
+at = [17, 0]
+anchor = [0.5, 0.62]
+scale = 1.15
+
+[entity."template:munitions_plant"]
+sheet = "tiles"
+at = [18, 0]
+anchor = [0.5, 0.62]
+scale = 1.15
+
+[entity."template:bridge"]
+sheet = "tiles"
+at = [19, 0]
+anchor = [0.5, 0.62]
+scale = 1.2
+
+[entity."template:smelter"]
+sheet = "tiles"
+px = [0, 16, 16, 32]
+anchor = [0.5, 0.72]
+scale = 1.1
+
+[entity."template:assembly_hall"]
+sheet = "tiles"
+px = [16, 16, 16, 32]
+anchor = [0.5, 0.72]
+scale = 1.1
+
+[entity."template:truck"]
+sheet = "tiles"
+px = [0, 48, 48, 32]
+anchor = [0.5, 0.72]
+scale = 0.62
+
+# ----------------------------------------------------------------- people
+# Puny sheets: 32px frames, direction rows S,SE,E,NE,N,NW,W,SW; cols 0-3.
+[entity."template:miner"]
+sheet = "human_worker_red"
+frame = [32, 32]
+anchor = [0.5, 0.70]
+scale = 1.05
+anims.idle = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1], fps = 2.5 }
+anims.walk = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1, 2, 3], fps = 9 }
+
+[entity."template:hauler"]
+sheet = "character_base"
+frame = [32, 32]
+anchor = [0.5, 0.70]
+scale = 1.05
+anims.idle = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1], fps = 2.5 }
+anims.walk = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1, 2, 3], fps = 9 }
+
+[entity."template:operator"]
+sheet = "human_worker_cyan"
+frame = [32, 32]
+anchor = [0.5, 0.70]
+scale = 1.05
+anims.idle = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1], fps = 2.5 }
+anims.walk = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1, 2, 3], fps = 9 }
+
+[entity."template:porter"]
+sheet = "archer_green"
+frame = [32, 32]
+anchor = [0.5, 0.70]
+scale = 1.05
+anims.idle = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1], fps = 2.5 }
+anims.walk = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1, 2, 3], fps = 9 }
+
+[entity."template:militia"]
+sheet = "soldier_blue"
+frame = [32, 32]
+anchor = [0.5, 0.70]
+scale = 1.12
+anims.idle = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1], fps = 2.5 }
+anims.walk = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1, 2, 3], fps = 9 }
+
+[entity."template:engineer"]
+sheet = "mage_red"
+frame = [32, 32]
+anchor = [0.5, 0.70]
+scale = 1.05
+anims.idle = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1], fps = 2.5 }
+anims.walk = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1, 2, 3], fps = 9 }
+
+[entity."template:dispatcher"]
+sheet = "archer_purple"
+frame = [32, 32]
+anchor = [0.5, 0.70]
+scale = 1.05
+anims.idle = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1], fps = 2.5 }
+anims.walk = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1, 2, 3], fps = 9 }
+
+[entity."template:officer"]
+sheet = "soldier_yellow"
+frame = [32, 32]
+anchor = [0.5, 0.70]
+scale = 1.12
+anims.idle = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1], fps = 2.5 }
+anims.walk = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1, 2, 3], fps = 9 }
+
+[entity."template:raider"]
+sheets = ["orc_grunt", "orc_peon_red"]
+frame = [32, 32]
+anchor = [0.5, 0.70]
+scale = 1.12
+anims.idle = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1], fps = 2.5 }
+anims.walk = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1, 2, 3], fps = 9 }

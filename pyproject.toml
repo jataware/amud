@@ -1,0 +1,43 @@
+[project]
+name = "warren"
+version = "0.1.0"
+description = "WARREN: a MUD-inspired engine for evaluating goal-directed multi-agent AI populations"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Jataware Corp", email = "info@jataware.com" }]
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["multi-agent", "simulation", "llm-agents", "evaluation", "mud", "discrete-event"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Games/Entertainment :: Simulation",
+]
+
+[project.urls]
+Homepage = "https://www.jataware.com/demos/amud/"
+Repository = "https://github.com/jataware/warren"
+
+[project.optional-dependencies]
+serve = ["fastapi>=0.110,<1", "uvicorn>=0.29", "websockets>=12"]
+llm = ["anthropic>=0.40"]
+client = ["httpx>=0.27"]
+pydantic-ai = ["pydantic-ai-slim>=2,<3", "httpx>=0.27"]
+# httpx: starlette's TestClient transport, needed by the serve tests only
+dev = ["pytest>=8.0", "httpx>=0.27"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+# `scenarios` ships in the wheel so `discover_scenarios()` (and the serve
+# index) works from a plain install, not just a repo checkout
+packages = ["warren", "scenarios"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

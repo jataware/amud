@@ -1,0 +1,67 @@
+# overcooked_lite skin pack: a tiny tile-art kitchen with animated cooks.
+# Rebuild sheets with:  python scenarios/skins/overcooked_lite/build.py
+
+[pack]
+tile = 16
+background = "#131017"
+
+[sheets.tiles]
+file = "sheets/tiles.png"
+
+[sheets.chef_red]
+file = "sheets/chef_red.png"
+
+[sheets.chef_cyan]
+file = "sheets/chef_cyan.png"
+
+# ---------------------------------------------------------------- terrain
+[terrain.kitchen_floor]
+sheet = "tiles"
+variants = [[0, 0], [1, 0]]
+pattern = "checker"
+
+[terrain.kitchen_wall]
+sheet = "tiles"
+variants = [[2, 0], [3, 0], [4, 0]]
+
+# --------------------------------------------------------------- stations
+[entity."template:chop_station"]
+sheet = "tiles"
+at = [5, 0]
+anchor = [0.5, 0.62]
+
+[entity."template:stove"]
+sheet = "tiles"
+frame = [16, 32]
+at = [0, 1]
+anchor = [0.5, 0.72]
+
+[entity."template:crate"]
+sheet = "tiles"
+at = [6, 0]
+anchor = [0.5, 0.62]
+
+[entity."template:window"]
+sheet = "tiles"
+frame = [16, 32]
+at = [1, 1]
+anchor = [0.5, 0.72]
+
+# ------------------------------------------------------------------ cooks
+# Puny Characters worker sheets: 32px frames, 8 direction rows in order
+# S, SE, E, NE, N, NW, W, SW; columns 0-3 hold the idle/walk cycle.
+[entity."template:cook"]
+sheet = "chef_red"
+frame = [32, 32]
+anchor = [0.5, 0.70]
+scale = 1.15
+anims.idle = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1], fps = 2.5 }
+anims.walk = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1, 2, 3], fps = 9 }
+
+[entity."id:cook-b"]
+sheet = "chef_cyan"
+frame = [32, 32]
+anchor = [0.5, 0.70]
+scale = 1.15
+anims.idle = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1], fps = 2.5 }
+anims.walk = { dirs = { s = 0, e = 2, n = 4, w = 6 }, cols = [0, 1, 2, 3], fps = 9 }

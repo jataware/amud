@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#444"/>
+    </marker>
+  </defs>
+
+  <rect x="20" y="70" width="190" height="90" rx="8" fill="#fdf1d6" stroke="#c98a1a" stroke-width="1.4"/>
+  <text x="115" y="104" text-anchor="middle" fill="#1d1d1d" font-weight="bold" font-size="15">Event queue</text>
+  <text x="115" y="126" text-anchor="middle" fill="#555" font-size="12">one heap, simulated time</text>
+  <text x="115" y="142" text-anchor="middle" fill="#555" font-size="12">wakes, completions, processes</text>
+
+  <rect x="250" y="70" width="190" height="90" rx="8" fill="#e6f5e6" stroke="#3a9a3a" stroke-width="1.4"/>
+  <text x="345" y="104" text-anchor="middle" fill="#1d1d1d" font-weight="bold" font-size="15">Agents wake</text>
+  <text x="345" y="126" text-anchor="middle" fill="#555" font-size="12">observe text, choose a tool</text>
+  <text x="345" y="142" text-anchor="middle" fill="#555" font-size="12">LLM · scripted · remote</text>
+
+  <rect x="480" y="70" width="190" height="90" rx="8" fill="#f6e5f7" stroke="#9b3fa5" stroke-width="1.4"/>
+  <text x="575" y="104" text-anchor="middle" fill="#1d1d1d" font-weight="bold" font-size="15">Adjudicate</text>
+  <text x="575" y="126" text-anchor="middle" fill="#555" font-size="12">validate, resolve contention</text>
+  <text x="575" y="142" text-anchor="middle" fill="#555" font-size="12">deterministic</text>
+
+  <rect x="710" y="70" width="170" height="90" rx="8" fill="#e3eefc" stroke="#3b6fc4" stroke-width="1.4"/>
+  <text x="795" y="104" text-anchor="middle" fill="#1d1d1d" font-weight="bold" font-size="15">World + trace</text>
+  <text x="795" y="126" text-anchor="middle" fill="#555" font-size="12">apply deltas, log events</text>
+  <text x="795" y="142" text-anchor="middle" fill="#555" font-size="12">replay · viewer · scoring</text>
+
+  <rect x="330" y="205" width="240" height="50" rx="8" fill="#f0f0f0" stroke="#666" stroke-width="1.4"/>
+  <text x="450" y="226" text-anchor="middle" fill="#1d1d1d" font-weight="bold" font-size="15">Wake policy</text>
+  <text x="450" y="244" text-anchor="middle" fill="#555" font-size="12">who wakes next, and when</text>
+
+  <path d="M210,115 L250,115" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M440,115 L480,115" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M670,115 L710,115" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <path d="M115,70 C115,38 575,38 575,70" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="345" y="30" text-anchor="middle" fill="#444" font-size="11.5" font-style="italic">world events skip the agents</text>
+
+  <path d="M795,160 C795,230 690,230 570,230" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M330,230 C210,230 115,230 115,160" fill="none" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+</svg>
